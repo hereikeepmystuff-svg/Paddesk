@@ -1,7 +1,7 @@
 package com.paddesk
 
 import android.content.ComponentName
-import android.content.IBinder
+import android.os.IBinder
 import android.content.pm.PackageManager
 import android.content.ServiceConnection
 import rikka.shizuku.Shizuku
